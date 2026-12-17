@@ -1,0 +1,1 @@
+{"description":"JSON Cleanup Sprint: keep the first record per id, sort by ascending numeric id, preserve every field (make.fun bounty entry)","license":"MIT","name":"json-cleanup-sprint","private":true,"type":"module","version":"1.0.0"}
